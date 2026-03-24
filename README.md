@@ -221,9 +221,8 @@ See [LICENSE](LICENSE) for details.
 
 ## 📬 Contact | 联系
 
-- **Author:** Caesar (@CaesarYP)
+- **Author:** CaesarYP
 - **Issues:** [GitHub Issues](https://github.com/CaesarYP/rm-safety/issues)
-- **Discord:** [OpenClaw Community](https://discord.com/invite/clawd)
 
 ---
 
